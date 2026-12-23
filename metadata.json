@@ -1,0 +1,6 @@
+{
+  "name": "YASMIN AI — Voice-First AI Girlfriend Assistant",
+  "description": "A real-time, voice-to-voice AI assistant with a warm, witty persona, long-term memory, app launcher, YouTube player, and Coding Studio powered by Gemini.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
